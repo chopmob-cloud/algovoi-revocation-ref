@@ -50,3 +50,11 @@ cascade proof (that an action at or after `revoked_at_ms` acted under revoked au
 even across several hops) is a separate AlgoVoi component, the commercial Orchestrator.
 
 Apache-2.0. Byte-identical to the TypeScript twin.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and verifying agent actions
+- [`algovoi-delegation-ref`](https://github.com/chopmob-cloud/algovoi-delegation-ref): content-addressed delegation references for Keystone
+- [`algovoi-journey-ref`](https://github.com/chopmob-cloud/algovoi-journey-ref): content-addressed journey references for Keystone
+<!-- related:end -->
